@@ -1,4 +1,4 @@
-## Olá, eu sou o José Ortiz 👋
+## Olá, eu sou o José Ortiz
 
 Analista de Sistemas na **Nova Tratores**, concessionária Mahindra em Piraju, interior de São Paulo.
 
